@@ -54,7 +54,7 @@ class VoiceInputManager(private val context: Context) {
                     val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                     val firstWord = matches?.firstOrNull()
                         ?.trim()
-                        ?.split(Regex("\s+"))
+                        ?.split(Regex("\\s+"))
                         ?.firstOrNull()
                         .orEmpty()
                     if (firstWord.isNotEmpty()) {
