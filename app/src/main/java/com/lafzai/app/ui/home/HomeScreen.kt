@@ -473,7 +473,7 @@ private fun WordResultCard(
                         )
                     }
                     Text(
-                        text = ""${sense.exampleEnglish}"",
+                        text = sense.exampleEnglish,
                         fontSize = (13 * fontScale).sp,
                         color = InkSecondary
                     )

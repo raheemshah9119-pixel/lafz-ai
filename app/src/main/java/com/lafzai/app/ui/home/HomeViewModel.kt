@@ -98,7 +98,7 @@ class HomeViewModel(application: Application) : AndroidViewModel(application) {
                 }
             } else {
                 _selectedWord.value = null
-                _notFoundMessage.value = ""$target" was not found in the Phase 1 starter lexicon."
+                _notFoundMessage.value = "\"$target\" was not found in the Phase 1 starter lexicon."
             }
         }
     }
