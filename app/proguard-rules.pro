@@ -1,0 +1,1 @@
+-keep class com.lafzai.app.data.local.** { *; }
